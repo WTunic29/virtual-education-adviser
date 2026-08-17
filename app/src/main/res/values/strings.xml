@@ -1,0 +1,20 @@
+<resources>
+
+    <string name="app_name">Virtual Education</string>
+    <string name="find_services">Buscar servicios</string>
+    <string name="choose_category">Elige una categoría</string>
+    <string name="services_title">Servicios disponibles</string>
+    <string name="educacion_virtual">Educación Virtual</string>
+    <string name="university">Universidad Piloto de Colombia</string>
+    <string name="category_label">Categoría</string>
+    <string name="education_subtitle">Consulta los servicios académicos disponibles</string>
+
+    <string-array name="service_categories">
+        <item>Foro</item>
+        <item>Tutorías</item>
+        <item>Biblioteca</item>
+        <item>Evaluaciones</item>
+        <item>Recursos multimedia</item>
+    </string-array>
+
+</resources>
